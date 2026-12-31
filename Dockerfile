@@ -10,6 +10,9 @@ ENV PYTHONUNBUFFERED=1 \
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
+        wget \
+        curl \
+        sudo \
         bash \
         ca-certificates \
         curl \
