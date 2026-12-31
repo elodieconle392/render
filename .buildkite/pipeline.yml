@@ -1,0 +1,9 @@
+steps:
+  - label: ":mag: Cek spek agent Render"
+    command: |
+      echo "hostname: $(hostname)"
+      echo "cpu: $(nproc)"
+      free -h
+      df -h /tmp
+    agents:
+      queue: "render"
